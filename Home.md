@@ -2,7 +2,7 @@
 ## 2015/1 Paper Discussion Schedule
 Meetings are held at Wednesdays 13h30
 * 25/02 - [A Review of Machine Learning for Automated Planning](http://www.dtic.upf.edu/~sjimenez/publications/sergio-ker11/sergio-ker11.pdf) - Sergio Jiménez, Tomás de la Rosa, Susana Fernández, Fernando Fernández and Daniel Borrajo.
-* 04/03 -[Robotics and Artificial Intelligence:a Perspective on Deliberation Functions](http://homepages.laas.fr/felix/publis-pdf/aicom13.pdf) - Félix Ingrand and Malik Ghallab.
+* 04/03 - [Robotics and Artificial Intelligence:a Perspective on Deliberation Functions](http://homepages.laas.fr/felix/publis-pdf/aicom13.pdf) - Félix Ingrand and Malik Ghallab.
 * 11/03 - TBD
 * 18/03 - TBD
 * 25/03 - TBD
