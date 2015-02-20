@@ -1,0 +1,13 @@
+# Meetings for the Group on Autonomous Systems
+## 2015/1 Paper Discussion Schedule
+Meetings are held at Wednesdays 13h30
+* 25/02 - [A Review of Machine Learning for Automated Planning](http://www.dtic.upf.edu/~sjimenez/publications/sergio-ker11/sergio-ker11.pdf) - Sergio Jiménez, Tomás de la Rosa, Susana Fernández, Fernando Fernández and Daniel Borrajo.
+* 04/03 - TBD
+* 11/03 - TBD
+* 18/03 - TBD
+* 25/03 - TBD
+* 01/04 - TBD
+* 08/04 - TBD
+* 15/04 - TBD
+* 22/04 - TBD
+* 29/04 - TBD
