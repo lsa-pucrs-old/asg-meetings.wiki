@@ -3,7 +3,7 @@
 Meetings are held at Wednesdays 13h30
 * 25/02 - [A Review of Machine Learning for Automated Planning](http://www.dtic.upf.edu/~sjimenez/publications/sergio-ker11/sergio-ker11.pdf) - Sergio Jiménez, Tomás de la Rosa, Susana Fernández, Fernando Fernández and Daniel Borrajo.
   [[Paper Ideas - Planning and Machine Learning]]
-* 04/03 - [Robotics and Artificial Intelligence:a Perspective on Deliberation Functions](http://homepages.laas.fr/felix/publis-pdf/aicom13.pdf) - Félix Ingrand and Malik Ghallab.
+* 04/03 - [Robotics and Artificial Intelligence: a Perspective on Deliberation Functions](http://homepages.laas.fr/felix/publis-pdf/aicom13.pdf) - Félix Ingrand and Malik Ghallab.
 * 11/03 - [On the Testability of BDI Agent Systems](https://www.jair.org/papers/paper4458.html) - Michael Winikoff and Stephen Cranefield
 * 18/03 - TBD
 * 25/03 - TBD
