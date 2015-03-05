@@ -12,3 +12,16 @@ Meetings are held at Wednesdays 13h30
 * 15/04 - TBD
 * 22/04 - TBD
 * 29/04 - TBD
+* 06/05 - TBD (surprise paper from AAMAS, sent from Felipe)
+* 13/05 - TBD
+* 20/05 - TBD
+* 27/05 - TBD
+* 03/05 - TBD
+* 10/05 - TBD
+* 17/05 - TBD
+* 24/05 - TBD
+* 01/06 - TBD
+* 08/06 - TBD
+* 15/06 - TBD
+* 22/06 - TBD
+* 29/06 - TBD
