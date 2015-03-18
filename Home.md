@@ -8,7 +8,7 @@ Meetings are held at Wednesdays 13h30
 * 18/03 - [Deep Learning of Representations: Looking Forward](http://arxiv.org/pdf/1305.0445.pdf) - Yoshua Bengio
 * 25/03 - [Combined Task and Motion Planning Through an Extensible Planner-Independent Interface Layer](http://www.cs.berkeley.edu/~siddharth/Publications/icra14.pdf) - Siddharth Srivastava, Eugene Fang, Lorenzo Riano, Rohan Chitnis, Stuart Russell and Pieter Abbeel
 * 01/04 - [A Normative Agent-based Model for Predicting Smoking Cessation Trends](http://ial.eecs.ucf.edu/pdf/Sukthankar-Rahmatollah-AAMAS2014.pdf) - Rahmatollah Beheshti and Gita Sukthankar
-* 08/04 - TBD
+* 08/04 - [Decision-Theoretic, High-level Agent Programming in the Situation Calculus](http://www.cs.toronto.edu/kr/papers/dtgologaaai00.pdf) - Craig Boutilier, Ray Reiter, Mikhail Soutchanski and Sebastian Thrun
 * 15/04 - TBD
 * 22/04 - TBD
 * 29/04 - TBD
