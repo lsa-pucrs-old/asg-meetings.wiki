@@ -6,4 +6,8 @@ Principalmente em [13:38](https://www.youtube.com/watch?v=kvLamXvgrow&t=818), po
 
 # Questions
 
-Soon.
+* **What approach did the authors take to combine task planning with motion planning? And how does it differ from the related work?**
+
+* **What are the two modes of the TryRefine subroutine for?**
+
+* **Why did the authors chose to use two different task planners for their experiments?**
