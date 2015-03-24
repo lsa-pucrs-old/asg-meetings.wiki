@@ -14,7 +14,7 @@ Meetings are held at Wednesdays 13h30
 * 29/04 - TBD
 * 06/05 - TBD (surprise paper from AAMAS, sent from Felipe)
 * 13/05 - TBD
-* 20/05 - TBD
+* 20/05 - [Distributed Heuristic Forward Search for Multi-agent Planning](https://www.jair.org/media/4295/live-4295-8227-jair.pdf) - Raz Nissim and Ronen Brafman
 * 27/05 - TBD
 * 03/05 - TBD
 * 10/05 - TBD
