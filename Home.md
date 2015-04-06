@@ -18,6 +18,7 @@ Meetings are held at Wednesdays 13h30
   [[Combined Task and Motion Planning]]
 
 * 01/04 - [A Normative Agent-based Model for Predicting Smoking Cessation Trends](http://ial.eecs.ucf.edu/pdf/Sukthankar-Rahmatollah-AAMAS2014.pdf) - Rahmatollah Beheshti and Gita Sukthankar
+:-1:
 
 * 08/04 - [Decision-Theoretic, High-level Agent Programming in the Situation Calculus](http://www.cs.toronto.edu/kr/papers/dtgologaaai00.pdf) - Craig Boutilier, Ray Reiter, Mikhail Soutchanski and Sebastian Thrun
 
