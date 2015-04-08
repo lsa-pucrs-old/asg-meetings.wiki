@@ -21,6 +21,7 @@ Meetings are held at Wednesdays 13h30
 :-1:
 
 * 08/04 - [Decision-Theoretic, High-level Agent Programming in the Situation Calculus](http://www.cs.toronto.edu/kr/papers/dtgologaaai00.pdf) - Craig Boutilier, Ray Reiter, Mikhail Soutchanski and Sebastian Thrun
+:+1: 
 
 * 15/04 - [The Combinatorial Multi-Armed Bandit Problem and Its Application to Real-Time Strategy Games](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/view/7377) - Santiago Ontañón
 
