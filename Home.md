@@ -23,7 +23,7 @@ Meetings are held at Wednesdays 13h30
 * 08/04 - [Decision-Theoretic, High-level Agent Programming in the Situation Calculus](http://www.cs.toronto.edu/kr/papers/dtgologaaai00.pdf) - Craig Boutilier, Ray Reiter, Mikhail Soutchanski and Sebastian Thrun
 :+1: 
 
-* 15/04 - [The Combinatorial Multi-Armed Bandit Problem and Its Application to Real-Time Strategy Games](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/view/7377) - Santiago Ontañón
+* 15/04 - [The Combinatorial Multi-Armed Bandit Problem and Its Application to Real-Time Strategy Games](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/view/7377) - Santiago Ontañón :+1: 
 
 * 22/04 - [The actorʼs view of automated planning and acting: A position paper](http://www.sciencedirect.com/science/article/pii/S0004370213001173) - Malik Ghallab, Dana Nau and Paolo Traverso
 
@@ -38,11 +38,18 @@ Meetings are held at Wednesdays 13h30
 * 27/05 - [Distributed Heuristic Forward Search for Multi-agent Planning](https://www.jair.org/media/4295/live-4295-8227-jair.pdf) - Raz Nissim and Ronen Brafman
 
 * 03/05 - [A Neural Probabilistic Language Model](http://machinelearning.wustl.edu/mlpapers/paper_files/BengioDVJ03.pdf) - Yoshua Bengio, Réjean Ducharme, Pascal Vincent and Christian Jauvin
-* 10/05 - TBD
-* 17/05 - TBD
-* 24/05 - TBD
-* 01/06 - TBD
-* 08/06 - TBD
-* 15/06 - TBD
-* 22/06 - TBD
+
+* 10/05 - [D* Lite](http://idm-lab.org/bib/abstracts/papers/aaai02b.pdf) - Sven Koenig and Maxim Likhachev
+
+* 17/05 - [Truncated Incremental Search: Faster Replanning by Exploiting Suboptimality](http://www.cs.cmu.edu/~./maxim/files/truncincsearch_aaai13.pdf) - Sandip Aine and Maxim Likhachev
+
+* 24/05 - [The Fast Downward Planning System](http://gki.informatik.uni-freiburg.de/papers/helmert-jair06.pdf) - Malte Helmert
+
+* 01/06 - :question: [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
+
+* 08/06 - :question: [Learning hierarchical task network domains from partially observed plan traces](http://www.sciencedirect.com/science/article/pii/S0004370214000447) - Hankz Hankui Zhuoa, Héctor Muñoz-Avilab and Qiang Yang
+
+* 15/06 - :question: [On our best behaviour](http://www.sciencedirect.com/science/article/pii/S0004370214000356) - Hector Levesque
+
+* 22/06 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
 * 29/06 - TBD
