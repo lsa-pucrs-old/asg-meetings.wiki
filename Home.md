@@ -26,6 +26,7 @@ Meetings are held at Wednesdays 13h30
 * 15/04 - [The Combinatorial Multi-Armed Bandit Problem and Its Application to Real-Time Strategy Games](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/view/7377) - Santiago Ontañón :+1: 
 
 * 22/04 - [The actorʼs view of automated planning and acting: A position paper](http://www.sciencedirect.com/science/article/pii/S0004370213001173) - Malik Ghallab, Dana Nau and Paolo Traverso
+  * [Dana Nau copy](http://www.cs.umd.edu/~nau/papers/ghallab2014actors.pdf)
 
 * 29/04 - [From Machine Learning to Machine Reasoning](http://arxiv.org/pdf/1102.1808v3.pdf) - Léon Bottou
 
