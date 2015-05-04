@@ -29,7 +29,7 @@ Meetings are held at Wednesdays 13h30
 
 * 29/04 - [From Machine Learning to Machine Reasoning](http://arxiv.org/pdf/1102.1808v3.pdf) - Léon Bottou
 
-* 06/05 - TBD (surprise paper from AAMAS, sent from Felipe)
+* 06/05 - [Optimisation and Relaxation for Multiagent Planning in the Situation Calculus] (surprise paper from AAMAS, sent from Felipe)
 
 * 13/05 - TBD
 
