@@ -29,7 +29,7 @@ Meetings are held at Wednesdays 13h30
 
 * 29/04 - [From Machine Learning to Machine Reasoning](http://arxiv.org/pdf/1102.1808v3.pdf) - Léon Bottou
 
-* 06/05 - [Optimisation and Relaxation for Multiagent Planning in the Situation Calculus](http://www.aamas2015.com/en/AAMAS_2015_USB/aamas/p1141.pdf) - Toby O. Davies, Adrian R. Pearce, Peter J. Stuckey and Harald Søndergaard
+* 06/05 - [Optimisation and Relaxation for Multiagent Planning in the Situation Calculus](http://www.aamas2015.com/en/AAMAS_2015_USB/aamas/p1141.pdf) - Toby O. Davies, Adrian R. Pearce, Peter J. Stuckey and Harald Søndergaard :-1:
 
 * 13/05 - TBD
 
