@@ -35,7 +35,7 @@ Meetings are held at Wednesdays 13h30
 
 * 20/05 - No paper (cooldown for Felipe)
 
-* 27/05 - [Distributed Heuristic Forward Search for Multi-agent Planning](https://www.jair.org/media/4295/live-4295-8227-jair.pdf) - Raz Nissim and Ronen Brafman
+* 27/05 - [Distributed Heuristic Forward Search for Multi-agent Planning](https://www.jair.org/media/4295/live-4295-8227-jair.pdf) - Raz Nissim and Ronen Brafman :+1: 
 
 * 03/06 - [A Neural Probabilistic Language Model](http://machinelearning.wustl.edu/mlpapers/paper_files/BengioDVJ03.pdf) - Yoshua Bengio, Réjean Ducharme, Pascal Vincent and Christian Jauvin
 
