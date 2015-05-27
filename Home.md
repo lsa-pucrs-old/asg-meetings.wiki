@@ -37,19 +37,19 @@ Meetings are held at Wednesdays 13h30
 
 * 27/05 - [Distributed Heuristic Forward Search for Multi-agent Planning](https://www.jair.org/media/4295/live-4295-8227-jair.pdf) - Raz Nissim and Ronen Brafman
 
-* 03/05 - [A Neural Probabilistic Language Model](http://machinelearning.wustl.edu/mlpapers/paper_files/BengioDVJ03.pdf) - Yoshua Bengio, Réjean Ducharme, Pascal Vincent and Christian Jauvin
+* 03/06 - [A Neural Probabilistic Language Model](http://machinelearning.wustl.edu/mlpapers/paper_files/BengioDVJ03.pdf) - Yoshua Bengio, Réjean Ducharme, Pascal Vincent and Christian Jauvin
 
-* 10/05 - [D* Lite](http://idm-lab.org/bib/abstracts/papers/aaai02b.pdf) - Sven Koenig and Maxim Likhachev
+* 10/06 - [D* Lite](http://idm-lab.org/bib/abstracts/papers/aaai02b.pdf) - Sven Koenig and Maxim Likhachev
 
-* 17/05 - [Truncated Incremental Search: Faster Replanning by Exploiting Suboptimality](http://www.cs.cmu.edu/~./maxim/files/truncincsearch_aaai13.pdf) - Sandip Aine and Maxim Likhachev
+* 17/06 - [Truncated Incremental Search: Faster Replanning by Exploiting Suboptimality](http://www.cs.cmu.edu/~./maxim/files/truncincsearch_aaai13.pdf) - Sandip Aine and Maxim Likhachev
 
-* 24/05 - [The Fast Downward Planning System](http://gki.informatik.uni-freiburg.de/papers/helmert-jair06.pdf) - Malte Helmert
+* 24/06 - [The Fast Downward Planning System](http://gki.informatik.uni-freiburg.de/papers/helmert-jair06.pdf) - Malte Helmert
 
-* 01/06 - :question: [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
+* 01/07 - :question: [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
 
-* 08/06 - :question: [Learning hierarchical task network domains from partially observed plan traces](http://www.sciencedirect.com/science/article/pii/S0004370214000447) - Hankz Hankui Zhuoa, Héctor Muñoz-Avilab and Qiang Yang
+* 08/07 - :question: [Learning hierarchical task network domains from partially observed plan traces](http://www.sciencedirect.com/science/article/pii/S0004370214000447) - Hankz Hankui Zhuoa, Héctor Muñoz-Avilab and Qiang Yang
 
-* 15/06 - :question: [On our best behaviour](http://www.sciencedirect.com/science/article/pii/S0004370214000356) - Hector Levesque
+* 15/07 - :question: [On our best behaviour](http://www.sciencedirect.com/science/article/pii/S0004370214000356) - Hector Levesque
 
-* 22/06 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
-* 29/06 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang
+* 22/07 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
+* 29/07 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang
