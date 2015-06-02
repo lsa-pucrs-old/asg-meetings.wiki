@@ -37,9 +37,9 @@ Meetings are held at Wednesdays 13h30
 
 * 27/05 - [Distributed Heuristic Forward Search for Multi-agent Planning](https://www.jair.org/media/4295/live-4295-8227-jair.pdf) - Raz Nissim and Ronen Brafman :+1: 
 
-* 03/06 - [A Neural Probabilistic Language Model](http://machinelearning.wustl.edu/mlpapers/paper_files/BengioDVJ03.pdf) - Yoshua Bengio, Réjean Ducharme, Pascal Vincent and Christian Jauvin
+* 03/06 - [D* Lite](http://idm-lab.org/bib/abstracts/papers/aaai02b.pdf) - Sven Koenig and Maxim Likhachev
 
-* 10/06 - [D* Lite](http://idm-lab.org/bib/abstracts/papers/aaai02b.pdf) - Sven Koenig and Maxim Likhachev
+* 10/06 - [A Neural Probabilistic Language Model](http://machinelearning.wustl.edu/mlpapers/paper_files/BengioDVJ03.pdf) - Yoshua Bengio, Réjean Ducharme, Pascal Vincent and Christian Jauvin
 
 * 17/06 - [Truncated Incremental Search: Faster Replanning by Exploiting Suboptimality](http://www.cs.cmu.edu/~./maxim/files/truncincsearch_aaai13.pdf) - Sandip Aine and Maxim Likhachev
 
