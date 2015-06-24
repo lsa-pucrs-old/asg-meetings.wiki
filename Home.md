@@ -47,9 +47,18 @@ Meetings are held at Wednesdays 13h30
 
 * 01/07 - :question: [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
 
-* 08/07 - :question: [Learning hierarchical task network domains from partially observed plan traces](http://www.sciencedirect.com/science/article/pii/S0004370214000447) - Hankz Hankui Zhuoa, Héctor Muñoz-Avilab and Qiang Yang
+* 08/07 - Anibal
 
-* 15/07 - :question: [On our best behaviour](http://www.sciencedirect.com/science/article/pii/S0004370214000356) - Hector Levesque
+* 15/07 - :question:
 
-* 22/07 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
-* 29/07 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang
+* 22/07 - :question:
+
+* 29/07 - :question:
+
+* 05/08 - :question: [Learning hierarchical task network domains from partially observed plan traces](http://www.sciencedirect.com/science/article/pii/S0004370214000447) - Hankz Hankui Zhuoa, Héctor Muñoz-Avilab and Qiang Yang
+
+* 12/08 - :question: [On our best behaviour](http://www.sciencedirect.com/science/article/pii/S0004370214000356) - Hector Levesque
+
+* 19/08 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
+
+* 26/08 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang
