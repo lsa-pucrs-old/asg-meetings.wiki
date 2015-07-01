@@ -45,7 +45,7 @@ Meetings are held at Wednesdays 13h30
 
 * 24/06 - [The Fast Downward Planning System](http://gki.informatik.uni-freiburg.de/papers/helmert-jair06.pdf) - Malte Helmert
 
-* 01/07 - :question: [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
+* 01/07 - No meeting :8ball: 
 
 * 08/07 - Anibal
 
@@ -53,7 +53,7 @@ Meetings are held at Wednesdays 13h30
 
 * 22/07 - :question:
 
-* 29/07 - :question:
+* 29/07 - [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
 
 * 05/08 - :question: [Learning hierarchical task network domains from partially observed plan traces](http://www.sciencedirect.com/science/article/pii/S0004370214000447) - Hankz Hankui Zhuoa, Héctor Muñoz-Avilab and Qiang Yang
 
