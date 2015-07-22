@@ -47,18 +47,20 @@ Meetings are held at Wednesdays 13h30
 
 * 01/07 - No meeting :8ball: 
 
-* 08/07 - Anibal
+* 08/07 - Mock Progress Report -- Anibal
 
-* 15/07 - :question:
+* 15/07 - Mock Progress Report -- Ramon
 
-* 22/07 - :question:
+* 22/07 - Actual Progress Report -- Ramon
 
-* 29/07 - [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
+* 29/07 - Mock Progress Report -- Maurício
 
-* 05/08 - :question: [Learning hierarchical task network domains from partially observed plan traces](http://www.sciencedirect.com/science/article/pii/S0004370214000447) - Hankz Hankui Zhuoa, Héctor Muñoz-Avilab and Qiang Yang
+* 05/08 - [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
 
-* 12/08 - :question: [On our best behaviour](http://www.sciencedirect.com/science/article/pii/S0004370214000356) - Hector Levesque
+* 12/08 - :question: [Learning hierarchical task network domains from partially observed plan traces](http://www.sciencedirect.com/science/article/pii/S0004370214000447) - Hankz Hankui Zhuoa, Héctor Muñoz-Avilab and Qiang Yang
 
-* 19/08 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
+* 19/08 - :question: [On our best behaviour](http://www.sciencedirect.com/science/article/pii/S0004370214000356) - Hector Levesque
 
-* 26/08 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang
+* 26/08 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
+
+* 02/09 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang
