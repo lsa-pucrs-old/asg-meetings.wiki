@@ -47,13 +47,13 @@ Meetings are held at Wednesdays 13h30
 
 * 01/07 - No meeting :8ball: 
 
-* 08/07 - Mock Progress Report -- Anibal
+* 08/07 - :mortar_board: Mock Progress Report -- Anibal
 
-* 15/07 - Mock Progress Report -- Ramon
+* 15/07 - :mortar_board: Mock Progress Report -- Ramon
 
-* 22/07 - Actual Progress Report -- Ramon
+* 22/07 - :mortar_board: Actual Progress Report -- Ramon
 
-* 29/07 - Mock Progress Report -- Maurício
+* 29/07 - :mortar_board: Mock Progress Report -- Maurício
 
 * 05/08 - [HTN planning: Overview, comparison, and beyond](http://www.sciencedirect.com/science/article/pii/S0004370215000247) - Ilche Georgievski and Marco Aiello
 
