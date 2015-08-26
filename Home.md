@@ -63,11 +63,11 @@ Meetings are held at Wednesdays 13h30
 
 * 26/08 - :question: [On our best behaviour](http://www.sciencedirect.com/science/article/pii/S0004370214000356) - Hector Levesque
 
-* 02/09 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
+* 02/09 - [Commonsense Reasoning and Commonsense Knowledge in Artificial Intelligence](http://cacm.acm.org/magazines/2015/9/191169-commonsense-reasoning-and-commonsense-knowledge-in-artificial-intelligence/fulltext) - Ernest Davis and Gary Marcus
 
-* 09/09 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang
+* 09/09 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
 
-* 16/09 - :grey_question: 
+* 16/09 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang 
 
 * 23/09 - :grey_question:
 
