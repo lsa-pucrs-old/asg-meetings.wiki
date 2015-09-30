@@ -77,7 +77,7 @@ Meetings are held at Wednesdays 13h30
 
 * 07/10 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
 
-* 14/10 - :grey_question:
+* 14/10 - [Classical Planning Algorithms on the Atari Video Games](http://www.aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10142/10217) - Nir Lipovetzky, Miquel Ramirez and Hector Geffner
 
 * 21/10 - :grey_question:
 
