@@ -75,10 +75,10 @@ Meetings are held at Wednesdays 13h30
 
 * 30/09 - [Anytime heuristic search in temporal HTN planning for developing incident action plans](https://www.researchgate.net/publication/258212268_Anytime_heuristic_search_in_temporal_HTN_planning_for_developing_incident_action_plans) - Pan Tang, Hongwei Wang, Chao Qi and Jian Wang 
 
-* 07/10 - :question: [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
+* 07/10 - :runner: Moved
 
 * 14/10 - [Classical Planning Algorithms on the Atari Video Games](http://www.aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10142/10217) - Nir Lipovetzky, Miquel Ramirez and Hector Geffner
 
-* 21/10 - :grey_question:
+* 21/10 - [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
 
 * 28/10 - :grey_question:
