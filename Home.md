@@ -79,6 +79,6 @@ Meetings are held at Wednesdays 13h30
 
 * 14/10 - [Classical Planning Algorithms on the Atari Video Games](http://www.aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10142/10217) - Nir Lipovetzky, Miquel Ramirez and Hector Geffner
 
-* 21/10 - [Modular robotic systems: Methods and algorithms for abstraction, planning, control, and synchronization](http://www.sciencedirect.com/science/article/pii/S0004370215000260) - Hossein Ahmadzadeh and Ellips Masehian
-
+* 21/10 - [Law and logic: A review from an argumentation perspective](http://www.sciencedirect.com/science/article/pii/S0004370215000910) - Henry Prakken and [Giovanni Sartor](http://www.eui.eu/DepartmentsAndCentres/Law/People/Professors/Sartor.aspx "Nenhuma relação com o nosso estimado governador")
+ 
 * 28/10 - :grey_question:
