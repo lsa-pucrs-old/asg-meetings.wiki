@@ -77,8 +77,22 @@ Meetings are held at Wednesdays 13h30
 
 * 07/10 - :runner: Moved
 
-* 14/10 - [Classical Planning Algorithms on the Atari Video Games](http://www.aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10142/10217) - Nir Lipovetzky, Miquel Ramirez and Hector Geffner
+* 14/10 - 
 
-* 21/10 - [Law and logic: A review from an argumentation perspective](http://www.sciencedirect.com/science/article/pii/S0004370215000910) - Henry Prakken and [Giovanni Sartor](http://www.eui.eu/DepartmentsAndCentres/Law/People/Professors/Sartor.aspx "Nenhuma relação com o nosso estimado governador")
+* 21/10 - [Classical Planning Algorithms on the Atari Video Games](http://www.aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10142/10217) - Nir Lipovetzky, Miquel Ramirez and Hector Geffner
  
-* 28/10 - :grey_question:
+* 28/10 - [Law and logic: A review from an argumentation perspective](http://www.sciencedirect.com/science/article/pii/S0004370215000910) - Henry Prakken and [Giovanni Sartor](# "Nenhuma relação com o nosso estimado governador")
+
+* 4/11 - :grey_question: 
+
+* 11/11 - :grey_question: 
+
+* 18/11 - :grey_question: 
+
+* 25/11 - :grey_question: 
+
+* 2/12 - :grey_question: 
+
+* 9/12 - :grey_question: 
+
+* 16/12 - :grey_question: 
