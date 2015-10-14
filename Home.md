@@ -77,7 +77,7 @@ Meetings are held at Wednesdays 13h30
 
 * 07/10 - :runner: Moved
 
-* 14/10 - 
+* 14/10 - Talk "Blended Reality" by HP Inc. CTO Shane Wall
 
 * 21/10 - [Classical Planning Algorithms on the Atari Video Games](http://www.aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10142/10217) - Nir Lipovetzky, Miquel Ramirez and Hector Geffner
  
