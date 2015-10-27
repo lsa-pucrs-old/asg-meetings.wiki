@@ -81,9 +81,9 @@ Meetings are held at Wednesdays 13h30
 
 * 21/10 - [Classical Planning Algorithms on the Atari Video Games](http://www.aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10142/10217) - Nir Lipovetzky, Miquel Ramirez and Hector Geffner
  
-* 28/10 - [Law and logic: A review from an argumentation perspective](http://www.sciencedirect.com/science/article/pii/S0004370215000910) - Henry Prakken and [Giovanni Sartor](# "Nenhuma relação com o nosso estimado governador")
+* 28/10 - [Deep Neural Networks in Machine Translation: An Overview](http://www.nlpr.ia.ac.cn/cip/ZongPublications/2015/IEEE-Zhang-8-5.pdf) - Jiajun Zhang and Chengqing Zong
 
-* 4/11 - :grey_question: 
+* 4/11 - [Law and logic: A review from an argumentation perspective](http://www.sciencedirect.com/science/article/pii/S0004370215000910) - Henry Prakken and [Giovanni Sartor](# "Nenhuma relação com o nosso estimado governador")
 
 * 11/11 - :grey_question: 
 
