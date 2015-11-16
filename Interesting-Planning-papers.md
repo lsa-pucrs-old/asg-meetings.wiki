@@ -23,3 +23,4 @@ of domain knowledge for which these advantages are most
 apparent and define a language, DKEL, to represent these
 classes. DKEL is designed as an extension to PDDL."
 ) - [ICAPS 2013](https://scholar.google.com.br/scholar?q=Domain+Knowledge+in+Planning:+Representation+and+Use&hl=pt-BR&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0CBoQgQMwAGoVChMImeWzzK_oyAIVQROQCh1aUw7K "Google Scholar") - Patrik Haslum and Ulrich Scholz
+- [Latombe publication page](http://ai.stanford.edu/~latombe/pub.htm)
