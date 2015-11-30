@@ -89,10 +89,12 @@ Meetings are held at Wednesdays 13h30
 
 * 18/11 - :boat: Boat ride in shit creek
 
-* 25/11 - [Sequencing Operator Counts](http://www.aaai.org/ocs/index.php/ICAPS/ICAPS15/paper/view/10618) - Toby O. Davies, Adrian R. Pearce, Peter J. Stuckey, Nir Lipovetzky
+* 25/11 - :X: 
 
-* 2/12 - [Transferring knowledge as heuristics in reinforcement learning: A case-based approach](http://www.sciencedirect.com/science/article/pii/S000437021500082X) - Reinaldo A.C. Bianchi, Luiz A. Celiberto Jr., Paulo E. Santos, Jackson P. Matsuura, Ramon Lopez de Mantaras 
+* 2/12 - [Sequencing Operator Counts](http://www.aaai.org/ocs/index.php/ICAPS/ICAPS15/paper/view/10618) - Toby O. Davies, Adrian R. Pearce, Peter J. Stuckey, Nir Lipovetzky
 
-* 9/12 - [Law and logic: A review from an argumentation perspective](http://www.sciencedirect.com/science/article/pii/S0004370215000910) - Henry Prakken and [Giovanni Sartor](# "Nenhuma relação com o nosso estimado governador")
+* 9/12 - [Transferring knowledge as heuristics in reinforcement learning: A case-based approach](http://www.sciencedirect.com/science/article/pii/S000437021500082X) - Reinaldo A.C. Bianchi, Luiz A. Celiberto Jr., Paulo E. Santos, Jackson P. Matsuura, Ramon Lopez de Mantaras 
 
-* 16/12 - :grey_question: 
+* 16/12 - [Law and logic: A review from an argumentation perspective](http://www.sciencedirect.com/science/article/pii/S0004370215000910) - Henry Prakken and [Giovanni Sartor](# "Nenhuma relação com o nosso estimado governador")
+
+* 23/12 - :beers: :christmas_tree: :santa: :gift: 
