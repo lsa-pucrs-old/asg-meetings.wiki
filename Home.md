@@ -87,9 +87,9 @@ Meetings are held at Wednesdays 13h30
 
 * 11/11 - Jason Blum's visit
 
-* 18/11 - :boat: Boat ride in shit creek
+* 18/11 - :boat: :hankey: Boat ride in shit creek
 
-* 25/11 - :X: 
+* 25/11 - :x:
 
 * 2/12 - [Sequencing Operator Counts](http://www.aaai.org/ocs/index.php/ICAPS/ICAPS15/paper/view/10618) - Toby O. Davies, Adrian R. Pearce, Peter J. Stuckey, Nir Lipovetzky
 
