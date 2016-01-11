@@ -4,7 +4,7 @@ Meetings are held at Wednesdays 14h30
 
 ### January
 
-* [Paper] 13/01 - [WHY PROGRAMMING IS A GOOD MEDIUM FOR EXPRESSING POORLY UNDERSTOOD AND SLOPPILY-FORMULATED IDEAS](http://worrydream.com/refs/Minsky%20-%20Why%20programming%20is%20a%20good%20medium%20for%20expressing%20poorly%20understood%20and%20sloppily-formulated%20ideas.pdf)
+* [Paper] 13/01 - [Why programming is a good medium for expressing poorly understood and sloppily-formulated ideas](http://worrydream.com/refs/Minsky%20-%20Why%20programming%20is%20a%20good%20medium%20for%20expressing%20poorly%20understood%20and%20sloppily-formulated%20ideas.pdf)
 
 * [Lecture] 27/01 - Reparação de Planos - Maurício e Ramon.
 
