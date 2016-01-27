@@ -4,3 +4,6 @@ Lecture - 27/01/2016
 - [Fast Plan Adaptation through Planning Graphs: Local and Systematic Search Techniques](http://aaaipress.org/Papers/AIPS/2000/AIPS00-012.pdf "Repair Window")
 
 [PUT PDF LINK HERE](...)
+
+- Ideas:
+  -  HTN look-ahead based on predicate partitions (avoid certain branches based on operator usage).
