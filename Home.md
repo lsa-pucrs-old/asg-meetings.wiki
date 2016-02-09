@@ -5,13 +5,15 @@ Meetings are held at Wednesdays 14h30
 ### January
 
 * [Paper] 13/01 - [Why programming is a good medium for expressing poorly understood and sloppily-formulated ideas](http://worrydream.com/refs/Minsky%20-%20Why%20programming%20is%20a%20good%20medium%20for%20expressing%20poorly%20understood%20and%20sloppily-formulated%20ideas.pdf)
-
 * [Lecture] 27/01 - [Plan Repair - Maurício and Ramon](Plan-Repair-Lecture)
 
 ### February
 
 * Meneguzzi's holidays
- 
+* [Dissertation defense preview] - 11/02
+* [Dissertation defense preview] - TBD
+* [Dissertation defense preview] - TBD
+
 ### March
 
 * [Lecture] 16/03 - TBD
@@ -25,7 +27,7 @@ Meetings are held at Wednesdays 14h30
 ### May
 
 * [Lecture] 11/05 - TBD
-* [Lecture] 25/05 - TBD 
+* [Lecture] [25/05](https://en.wikipedia.org/wiki/Towel_Day) - TBD 
 
 ### June
 
