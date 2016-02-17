@@ -11,7 +11,7 @@ Meetings are held at Wednesdays 14h30
 
 * Meneguzzi's holidays
 * [Dissertation defense preview] Ramon - 11/02
-* [Dissertation defense preview] Maurício - 17/02
+* [Dissertation defense preview] Maurício - 17/02 [Hangouts Link](https://plus.google.com/u/0/events/cb57pshgps5fecj3780v390kr2c)
 * [Dissertation defense preview] Anibal - 24/02
 
 ### March
