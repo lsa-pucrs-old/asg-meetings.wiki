@@ -10,15 +10,15 @@ Meetings are held at Wednesdays 14h30
 ### February
 
 * Meneguzzi's holidays
-* [Dissertation defense preview] Ramon - 11/02
-* [Dissertation defense preview] Maurício - 17/02 [Hangouts Link](https://www.youtube.com/watch?v=DH9OCqqX3_g)
+* [Dissertation defense preview] 11/02 - Ramon
+* [Dissertation defense preview] 17/02 - Maurício - [Hangouts Link](https://www.youtube.com/watch?v=DH9OCqqX3_g)
 
 
 ### March
 
-* [Dissertation defense preview] Anibal - 02/03 [Hangouts Link](https://plus.google.com/events/cra611f9rqgf87i74rnls1hb8hg?hl=en)
+* [Dissertation defense preview] 02/03 - Anibal - [Hangouts Link](https://plus.google.com/events/cra611f9rqgf87i74rnls1hb8hg?hl=en)
 * [Lecture] 16/03 - TBD
-* [Presentation] Rafael Cardoso - A Distributed Online Multi-Agent Planning System - 23/03
+* [Presentation] 23/03 - Rafael Cardoso - A Distributed Online Multi-Agent Planning System
 * [Lecture] 30/03 - TBD 
 
 ### April
