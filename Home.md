@@ -16,10 +16,9 @@ Meetings are held at Wednesdays 14h30
 
 ### March
 
-* [Dissertation defense preview] 02/03 - Anibal - [Hangouts Link](https://plus.google.com/events/cra611f9rqgf87i74rnls1hb8hg?hl=en)
-* [Lecture] 16/03 - TBD
-* [Presentation] 23/03 - TBD
-* [Lecture] 30/03 - Rafael Cardoso - A Distributed Online Multi-Agent Planning System - [Hangouts Link](https://plus.google.com/events/c6011pp5vnvbg7scvu82s7qg5pc?hl=en)
+* [Dissertation defense preview] 02/03 - Anibal - [Hangouts Link](https://www.youtube.com/watch?v=oExB8FtFvBc)
+* [Paper Discussion] 23/03 - TBD
+* [Presentation] 30/03 - Rafael Cardoso - A Distributed Online Multi-Agent Planning System - [Hangouts Link](https://plus.google.com/events/c6011pp5vnvbg7scvu82s7qg5pc?hl=en)
 
 ### April
 
