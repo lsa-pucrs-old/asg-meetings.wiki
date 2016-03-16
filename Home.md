@@ -17,7 +17,7 @@ Meetings are held at Wednesdays 14h30
 ### March
 
 * [Dissertation defense preview] 02/03 - Anibal - [Hangouts Link](https://www.youtube.com/watch?v=oExB8FtFvBc)
-* [Paper Discussion] 23/03 - TBD
+* [Paper Discussion] 23/03 - [AI's 10 to Watch](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7389912&)
 * [Presentation] 30/03 - Rafael Cardoso - A Distributed Online Multi-Agent Planning System - [Hangouts Link](https://plus.google.com/events/c6011pp5vnvbg7scvu82s7qg5pc?hl=en)
 
 ### April
