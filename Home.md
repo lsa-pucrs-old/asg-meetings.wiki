@@ -11,14 +11,14 @@ Meetings are held at Wednesdays 14h30
 
 * Meneguzzi's holidays
 * [Dissertation defense preview] 11/02 - Ramon
-* [Dissertation defense preview] 17/02 - Maurício - [Hangouts Link](https://www.youtube.com/watch?v=DH9OCqqX3_g)
+* [Dissertation defense preview] 17/02 - Maurício - [Video Link](https://www.youtube.com/watch?v=DH9OCqqX3_g)
 
 
 ### March
 
-* [Dissertation defense preview] 02/03 - Anibal - [Hangouts Link](https://www.youtube.com/watch?v=oExB8FtFvBc)
+* [Dissertation defense preview] 02/03 - Anibal - [Video Link](https://www.youtube.com/watch?v=oExB8FtFvBc)
 * [Paper Discussion] 23/03 - [AI's 10 to Watch](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7389912&)
-* [Presentation] 30/03 - Rafael Cardoso - A Distributed Online Multi-Agent Planning System - [Hangouts Link](https://plus.google.com/events/c6011pp5vnvbg7scvu82s7qg5pc?hl=en)
+* [Presentation] 30/03 - Rafael Cardoso - A Distributed Online Multi-Agent Planning System - [Video Link](https://www.youtube.com/watch?v=-qH9NfQXmCU)
 
 ### April
 
