@@ -22,7 +22,7 @@ Meetings are held at Wednesdays 14h30
 
 ### April
 
-* [Lecture] 13/04 - [Are Elephants Bigger than Butterflies? Reasoning about Sizes of Objects](http://arxiv.org/pdf/1602.00753v1.pdf)
+* [Paper Discussion] 13/04 - [Are Elephants Bigger than Butterflies? Reasoning about Sizes of Objects](http://arxiv.org/pdf/1602.00753v1.pdf)
 * [Lecture] 27/04 - TBD 
 
 ### May
