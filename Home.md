@@ -23,11 +23,10 @@ Meetings are held at Wednesdays 14h30
 ### April
 
 * [Paper Discussion] 13/04 - [Are Elephants Bigger than Butterflies? Reasoning about Sizes of Objects](http://arxiv.org/pdf/1602.00753v1.pdf)
-* [Lecture] 27/04 - TBD 
 
 ### May
 
-* [Lecture] 11/05 - TBD
+* [Paper Discussion] 04/05 - [Anthropomorphism and AI: Turing’s much misunderstood imitation game](http://ac.els-cdn.com/S000437021100018X/1-s2.0-S000437021100018X-main.pdf?_tid=8989e132-0d52-11e6-842a-00000aab0f26&acdnat=1461856062_4642ea5ffb129e6c736fb283b473e871)
 * [Lecture] [25/05](https://en.wikipedia.org/wiki/Towel_Day) - TBD 
 
 ### June
