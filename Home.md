@@ -32,7 +32,7 @@ Meetings are held at Wednesdays 14h30
 
 ### June
 
-* [Open Discussion] [25/05](https://en.wikipedia.org/wiki/Towel_Day) - Conferences and Science, where are we going?
+* [Open Discussion] 01/06 - Conferences and Science, where are we going?
 * [Lecture] 08/05 - Felipe - How to write a paper?
 * [Lecture] 15/06 - TBD
 * [Lecture] 29/06 - TBD 
