@@ -26,7 +26,7 @@ Meetings are held at Wednesdays 14h30
 
 ### May
 
-* [Presentation] 04/05 - Maurício Magnaguagno: DOVETAIL - An abstraction for Classical Planning using a Visual Metaphor - [Video Link](https://plus.google.com/events/cdpc3dq7fb4h8kntdjgqg8jojmk?hl=pt-BR)
+* [Presentation] 04/05 - Maurício Magnaguagno: DOVETAIL - An abstraction for Classical Planning using a Visual Metaphor - [Video Link](https://www.youtube.com/watch?v=GQ5RFdkl0Ho)
 * [Lecture] 11/05 - Stephan Chang - Bayesian Networks
 * [Paper Discussion] 18/05 - [Anthropomorphism and AI: Turing’s much misunderstood imitation game](http://ac.els-cdn.com/S000437021100018X/1-s2.0-S000437021100018X-main.pdf?_tid=8989e132-0d52-11e6-842a-00000aab0f26&acdnat=1461856062_4642ea5ffb129e6c736fb283b473e871)
 
