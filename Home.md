@@ -34,10 +34,9 @@ Meetings are held at Wednesdays 14h30
 ### June
 
 * [Open Discussion] 01/06 - Conferences and Science, where are we going?
-* [Lecture] 15/06 - TBD
-* [Lecture] 29/06 - TBD 
+* [Presentation] 08/06 - Ideology as an Agent Behaviour - João Paulo and Leonardo
 
 ### July
 
-* [Lecture] 13/07 - TBD
+* [Presentation] 06/07 - Comparing Approaches to Subjectivity Classification: a Study on Portuguese Tweets - André and Matheus
 * [Lecture] 27/07 - TBD
